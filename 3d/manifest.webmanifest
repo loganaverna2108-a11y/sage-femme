@@ -1,0 +1,10 @@
+{
+  "name": "Midwife Through Time",
+  "short_name": "Midwife",
+  "lang": "fr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffe3ed",
+  "theme_color": "#ffd9e6",
+  "icons": [{ "src": "assets/icone.png", "sizes": "512x512", "type": "image/png" }]
+}

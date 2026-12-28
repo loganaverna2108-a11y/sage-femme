@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Midwife Through Time</title>
+  <meta name="description" content="Incarnez une sage-femme et voyagez dans huit périodes de l’histoire belge, de 1830 à 2026.">
+  <meta name="theme-color" content="#ffd9e6">
+  <meta property="og:title" content="Midwife Through Time">
+  <meta property="og:description" content="Une sage-femme, une machine temporelle, huit naissances, de 1830 à 2026.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icone.png">
+  <link rel="apple-touch-icon" href="assets/icone.png">
+  <link rel="preload" href="assets/fonts/Fredoka.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{ "imports": { "three": "./lib/three.module.min.js" } }</script>
+</head>
+<body>
+  <div id="scene" aria-hidden="true"></div>
+
+  <header id="hud" hidden>
+    <div id="where"><b id="place"></b><span id="points"></span></div>
+    <button class="round" id="home" type="button" aria-label="Revenir à la machine temporelle"><svg viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5M6.5 10v9h11v-9"/></svg></button>
+    <button class="round" id="mute" type="button" aria-label="Son"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.500V5.500L7.500 9.500z"/><path class="on" d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="off" d="m16 10 4.500 4.500m0-4.500L16 14.500"/></svg></button>
+  </header>
+
+  <button id="goal" type="button" hidden><i aria-hidden="true"></i><span></span><em>Y aller</em></button>
+  <button id="act" type="button" hidden></button>
+  <div id="stick" hidden aria-hidden="true"><i></i></div>
+
+  <section id="panel" tabindex="-1" hidden></section>
+  <div id="toast" role="status" hidden></div>
+  <div id="warp" hidden aria-hidden="true"><div class="dial"><i></i><i></i><i></i></div><b></b><span></span></div>
+
+  <div id="title">
+    <h1><small>Midwife</small> Through Time</h1>
+    <p>Une sage-femme, une machine temporelle, huit naissances&nbsp;: de 1830 à 2026.</p>
+    <div id="menu"><div class="bar" role="progressbar" aria-label="Chargement"><i></i></div></div>
+  </div>
+  <noscript>Ce jeu a besoin de JavaScript.</noscript>
+  <script type="module" src="js/jeu.js"></script>
+</body>
+</html>
